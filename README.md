@@ -4,6 +4,8 @@
 
 ### Region-Level Policy Optimization for Fine-grained MLLM Perception
 
+**ICLR 2027**
+
 [arXiv](https://arxiv.org/abs/2609.19745) &nbsp;|&nbsp; [Project page](https://yuhengsss.github.io/VisionRL2/) &nbsp;|&nbsp; [Weights & Data](https://huggingface.co/collections/YuhengSSS/visionrl2)
 
 <img src="project_page/assets/teaser_all.png" width="100%">
@@ -12,6 +14,7 @@
 
 ## Updates
 
+- **Dec. 2026** &mdash; Vision-RL² is accepted to **ICLR 2027**.
 - **Sep. 24, 2026** &mdash; SD-RPN (stage-1) checkpoints released for all four backbones
   ([Qwen3.5-4B](https://huggingface.co/YuhengSSS/SDRPN-Qwen3.5-4B),
   [Qwen3.5-9B](https://huggingface.co/YuhengSSS/SDRPN-Qwen3.5-9B),
@@ -286,11 +289,11 @@ Only the twig is trained, so a checkpoint can also be published as a twig-only d
 ## Citation
 
 ```bibtex
-@article{shi2026visionrl2,
-  title   = {Region-Level Policy Optimization for Fine-grained MLLM Perception},
-  author  = {Shi, Yuheng and Pei, Xiaohuan and Dong, Minjing and Xu, Chang},
-  journal = {arXiv preprint arXiv:2609.19745},
-  year    = {2026}
+@inproceedings{shi2027visionrl2,
+  title     = {Region-Level Policy Optimization for Fine-grained MLLM Perception},
+  author    = {Shi, Yuheng and Pei, Xiaohuan and Dong, Minjing and Xu, Chang},
+  booktitle = {ICLR},
+  year      = {2027}
 }
 
 @inproceedings{shi2026sdrpn,
